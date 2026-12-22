@@ -1,0 +1,2 @@
+tang terminal la noi tiep nhan ki tu lenh vi du nhu ls sau do se chuyen cho shell, shell se do trong he thong thu muc path xem co file ls khong, sau do se chay file ls, khi file ls chay se goi shell de xin kernel cung cap du lieu duoc luu trong o dia, kernel se kiem tra xem user chay lenh ls co du quyen xem khong, sau do kernel se lay du lieu tu o cung va tra ket qua cho lenh ls roi in ket qua ra man hinh terminal
+etc/passwd va etc/group la danh ba anh xa uid va gid
